@@ -6,7 +6,7 @@
     <title>Yide Bian</title>
 
     <meta name="author" content="Yide Bian">
-    <meta name="description" content="Yide Bian (卞议德), M.S. student in Data Science at Harvard University.">
+    <meta name="description" content="Yide Bian (卞议德), M.S. student in Data Science at Harvard University. Robotics, LLM interpretability, computational economics.">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="shortcut icon" href="images/favicon.ico" type="image/x-icon">
     <link rel="stylesheet" type="text/css" href="stylesheet.css">
@@ -26,13 +26,15 @@
                 </p>
                 <p>
                   I'm a master's student in Data Science at <a href="https://www.harvard.edu/">Harvard University</a>.
-                  I received my B.S. in Data Science (minor in Economics) from <a href="https://yuanpei.pku.edu.cn/">Yuanpei College</a>, Peking University, in 2026.
-                  I'm interested in large language models and computational economics.
+                  I received my B.S. in Data Science (minor in Economics) from <a href="https://yuanpei.pku.edu.cn/">Yuanpei College</a>, Peking University, in 2026, and spent Spring 2024 as an exchange student in EECS at <a href="https://eecs.berkeley.edu/">UC Berkeley</a>.
+                  I'm interested in interpretability and data attribution for large language models, embodied AI, and computational economics.
                 </p>
                 <p style="text-align:center">
                   <a href="mailto:yide_bian@g.harvard.edu">Email</a> &nbsp;/&nbsp;
                   <a href="https://github.com/bian1d">GitHub</a> &nbsp;/&nbsp;
-                  <a href="https://www.linkedin.com/in/bian1d">LinkedIn</a>
+                  <a href="https://www.linkedin.com/in/bian1d">LinkedIn</a> &nbsp;/&nbsp;
+                  <a href="https://www.instagram.com/bian1d.cn">Instagram</a> &nbsp;/&nbsp;
+                  <a href="https://x.com/1d_bian81585">X</a>
                 </p>
               </td>
               <td style="padding:2.5%;width:37%;max-width:37%">
@@ -45,15 +47,117 @@
           <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
             <tr>
               <td style="padding:16px;width:100%;vertical-align:middle">
-                <h2>Publications</h2>
+                <h2>Research &amp; Projects</h2>
+                <p>
+                  A few things I've worked on, most recent first. <span class="highlight">Highlighted</span>: the robot demo and my first paper.
+                </p>
               </td>
             </tr>
           </tbody></table>
 
           <table style="width:100%;border:0px;border-spacing:0px 10px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
 
-            <!-- market equilibrium paper -->
+            <!-- video-chattie: pause-and-ask companion, video autoplays -->
             <tr class="proj">
+              <td style="padding:16px;width:40%;vertical-align:middle">
+                <video class="featured-video" autoplay muted loop playsinline preload="metadata" poster="images/video_chattie_poster.jpg">
+                  <source src="files/video_chattie_demo.mp4" type="video/mp4">
+                </video>
+              </td>
+              <td style="padding:8px;width:60%;vertical-align:middle">
+                <span class="papertitle">Video-Chattie: Pause and Ask While You Watch</span>
+                <br>
+                <span class="meta">Harvard CS 2680 final project, still building</span>
+                <br>
+                <em>Nov &ndash; Dec 2026</em>
+                <br>
+                <a href="https://vchat-player-jswiidkrsq-uc.a.run.app/?ep=S1E01&amp;t=120&amp;play=1">watch House of Cards</a>
+                /
+                <a href="https://vchat-player-jswiidkrsq-uc.a.run.app/">paste a Bilibili / YouTube link</a>
+                /
+                <a href="files/video_chattie_demo.mp4">demo video</a>
+                <p></p>
+                <p>
+                  Watch a show and learn English. Press <b>E</b>: it explains the words in the current line you probably don't know. Hold &#8984;&#8997; and drag to pick any words yourself. Press <b>T</b> to ask a follow-up.
+                </p>
+              </td>
+            </tr>
+
+            <!-- robotics: featured, video autoplays -->
+            <tr class="proj featured">
+              <td style="padding:16px;width:40%;vertical-align:middle">
+                <video class="featured-video" autoplay muted loop playsinline controls preload="auto" poster="images/robotics_demo_poster.jpg">
+                  <source src="files/robotics_demo.mp4" type="video/mp4">
+                  Your browser does not support the video tag.
+                </video>
+              </td>
+              <td style="padding:8px;width:60%;vertical-align:middle">
+                <span class="papertitle">Motion Planning and Control for a Collaborative Robot&ndash;Quadruped System</span>
+                <br>
+                <span class="meta">Laboratory of Prof. He Wang, Peking University</span>
+                <br>
+                <em>Mar&ndash;Jun 2025</em>
+                <br>
+                <a href="files/robotics_demo.mp4">demo video (with sound)</a>
+                /
+                <a href="images/robot_onsite.jpg">on-site photo</a>
+                <p></p>
+                <p>
+                  RRT-based collaborative motion planning for a robot arm (GalBot) and a quadruped (Unitree Go2), so the two execute tasks in sync without colliding. Calibrated the quadruped's trajectory and locomotion parameters to close the sim-to-real gap on the real platforms.
+                </p>
+              </td>
+            </tr>
+
+            <!-- LLM data attribution -->
+            <tr class="proj">
+              <td style="padding:16px;width:40%;vertical-align:middle">
+                <a href="https://arxiv.org/abs/2308.03296"><img class="thumb" src="images/influence_thumb.png" alt="Token-wise influence heatmap from Grosse et al. (Anthropic, 2023): red tokens push the model toward the answer, teal tokens away" title="Token-wise influence heatmap, Grosse et al. (Anthropic, 2023)"></a>
+              </td>
+              <td style="padding:8px;width:60%;vertical-align:middle">
+                <span class="papertitle">Interpretable Data Attribution for LLM Post-training</span>
+                <br>
+                <span class="meta">Prof. Liangming Pan's group, Peking University</span>
+                <br>
+                <em>Dec 2025 &ndash; present</em>
+                <br>
+                builds on <a href="https://arxiv.org/abs/2308.03296">Grosse et al. 2023</a>
+                /
+                <a href="https://www.anthropic.com/research/studying-large-language-model-generalization-with-influence-functions">Anthropic research page</a>
+                <p></p>
+                <p>
+                  Which RLHF training samples make a language model less toxic? I apply influence-function data attribution to PPO rollouts, a setting that prior (pretraining-only) attribution work did not cover. EK-FAC influence functions implemented from scratch in PyTorch (within 1e-3 of brute-force Fisher computation); now extending the method to RLVR-trained reasoning models. Thumbnail: token-wise influence heatmap from Grosse et al.
+                </p>
+              </td>
+            </tr>
+
+            <!-- molecular force field (OC20) -->
+            <tr class="proj">
+              <td style="padding:16px;width:40%;vertical-align:middle">
+                <video class="featured-video" autoplay muted loop playsinline preload="metadata" poster="images/ocp_adsorption_poster.jpg">
+                  <source src="files/ocp_adsorption_loop.mp4" type="video/mp4">
+                </video>
+              </td>
+              <td style="padding:8px;width:60%;vertical-align:middle">
+                <span class="papertitle">Molecular Force Field Prediction with Graph Neural Networks</span>
+                <br>
+                <span class="meta">Laboratory of Prof. Di He, Peking University</span>
+                <br>
+                <em>Jun &ndash; Nov 2024</em>
+                <br>
+                <a href="https://arxiv.org/abs/2010.09990">OC20 dataset</a>
+                /
+                <a href="https://arxiv.org/abs/2306.12059">EquiformerV2</a>
+                /
+                <a href="https://github.com/FAIR-Chem/fairchem">animation: Open Catalyst Project</a>
+                <p></p>
+                <p>
+                  Does physics-informed design make force prediction more accurate? Forces are computed as energy gradients with respect to atomic positions, and the model is trained on OC20's structure-to-energy-and-forces task (~1.28M adsorbate&ndash;catalyst systems, like the adsorbate relaxing onto a metal surface on the left), matching the state-of-the-art EquiformerV2. I also wired real-time data streaming into Meta's Fairseq so training stayed stable across 8&times; RTX 4090 GPUs.
+                </p>
+              </td>
+            </tr>
+
+            <!-- market equilibrium paper -->
+            <tr class="proj featured">
               <td style="padding:16px;width:40%;vertical-align:middle">
                 <a href="https://arxiv.org/abs/2406.15459"><img class="thumb" src="images/marketfcnet_thumb.png" alt="MarketFCNet training process"></a>
               </td>
@@ -76,6 +180,8 @@
                 <a href="https://arxiv.org/abs/2406.15459">arXiv</a>
                 /
                 <a href="https://link.springer.com/chapter/10.1007/978-981-96-8312-3_27">Springer</a>
+                /
+                <a href="/posts/2024/02/large-scale-contextual-market-equilibrium/">abstract</a>
                 <p></p>
                 <p>
                   MarketFCNet approximates market equilibrium for markets with millions of buyers by parameterizing each allocation with a network that only sees the buyer's and the good's contexts. We also propose Nash Gap, a metric for how far an allocation&ndash;price pair is from equilibrium.
@@ -83,6 +189,24 @@
               </td>
             </tr>
 
+          </tbody></table>
+
+          <!-- ===== off the clock ===== -->
+          <table style="width:100%;border:0px;border-spacing:0px 10px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+            <tr class="proj">
+              <td style="padding:16px;width:40%;vertical-align:middle">
+                <a href="images/graduation_singing_large.jpg"><img class="thumb" src="images/graduation_singing.jpg" alt="Yide Bian singing on stage at the Yuanpei College 2026 commencement"></a>
+              </td>
+              <td style="padding:8px;width:60%;vertical-align:middle">
+                <span class="papertitle">Off the clock</span>
+                <br>
+                <span class="meta">Yuanpei College commencement, Peking University, July 2026</span>
+                <p></p>
+                <p>
+                  I sing (baritone); that's me on stage at my own graduation ceremony. I also throw frisbee, play tennis and ski, and some photos live on my <a href="/posts/2023/01/Photo_of_choice/">blog</a>.
+                </p>
+              </td>
+            </tr>
           </tbody></table>
 
           <!-- ===== footer ===== -->
